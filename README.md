@@ -1,0 +1,2 @@
+# Ayzi-ai
+Yapay zeka
